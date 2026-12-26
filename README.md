@@ -38,10 +38,10 @@ No time to wait for your music? `hold --impatient` loses hope ten times faster.
 
 ## Install
 
-You need [Rust](https://rustup.rs). Then, in this folder:
+You need [Rust](https://rustup.rs). Then:
 
 ```
-cargo install --path .
+cargo install --git https://github.com/Aduneer/please-hold
 ```
 
 | | |
@@ -94,3 +94,7 @@ One original 16-bar tune, worked out note by note by a small synthesiser. No rec
 - [src/lines.rs](src/lines.rs) is everything they say. New excuses go there.
 
 `hold --render some-folder` writes the music to WAV files.
+
+## License
+
+[MIT](LICENSE). Your rights are important to us.

@@ -3,6 +3,8 @@ name = "please-hold"
 version = "0.1.0"
 edition = "2024"
 description = "Hold music for slow commands. Your build is important to us."
+license = "MIT"
+repository = "https://github.com/Aduneer/please-hold"
 
 [[bin]]
 name = "hold"
