@@ -19,6 +19,11 @@ hold cargo build
 
 A small band plays until it's done, and somebody comes on the line now and then to thank you for your patience.
 
+<p align="center">
+  <img src="img/demo.svg" width="880" alt="A terminal runs hold --impatient ./build.sh. The build fetches left-pad, then the 1,203 things left-pad needs. In between, the voice on the line says: You are number 1 in the queue. Then: You are now number 2 in the queue, we don't know either. Your patience is escalated to a supervisor. The band goes from a pleasant bossa to a minor key, the build has been linking for a while, and the voice gives up pretending: We only have the one song. We lied about the queue. There was never a queue. Please don't hang up. Then: It finished! After 5m 57s! The pianist is crying!"><br>
+  <sub>A real call, the best of 400. <code>--impatient</code> makes the minutes ten times shorter; the recording itself isn't sped up. <a href="img/demo.py">Call again</a>.</sub>
+</p>
+
 ## The longer you wait, the worse they cope
 
 | You've waited | The band | The voice on the line |
