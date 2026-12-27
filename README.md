@@ -59,7 +59,7 @@ cargo install --git https://github.com/Aduneer/please-hold
 |---|---|
 | **Windows 11** | works in PowerShell and Git Bash |
 | **Linux** | works; needs `pacat` or `aplay` for the sound |
-| **macOS** | should work, but nobody has picked up yet |
+| **macOS** | works |
 
 ## Menu options
 
