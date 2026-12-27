@@ -9,6 +9,12 @@
   Your build is important to us. You are number 1 in the queue.
 </p>
 
+https://github.com/user-attachments/assets/a099576f-d8bd-4bc7-ac1c-45f1be204620
+
+<p align="center">
+  <sub>Our advert. Sound on. The kazoo paid for it.</sub>
+</p>
+
 ---
 
 Put `hold` in front of anything slow:
